@@ -1,7 +1,18 @@
 {
   "permissions": {
     "allow": [
-      "Bash(pip index:*)"
+      "Bash(pip index:*)",
+      "Bash(uv run:*)",
+      "Bash(wait:*)",
+      "Bash(printf:*)",
+      "Bash(uv sync:*)",
+      "Bash(python:*)",
+      "Bash(uv add:*)",
+      "Bash(modal run:*)",
+      "Bash(curl:*)",
+      "Bash(modal logs:*)",
+      "Bash(modal app:*)",
+      "Bash(echo:*)"
     ]
   }
 }
